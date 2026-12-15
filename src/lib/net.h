@@ -1,6 +1,6 @@
 /*
    Copyright 2026 코드집사 (codejipsa)
-   https://github.com/codejipsa/codejipsa-tcp
+   https://github.com/codejipsa/jigu-net
    SPDX-License-Identifier: Apache-2.0
 */
 

@@ -42,7 +42,7 @@ Limitations: display only, there is no Hangul input method yet. Needs a VGA card
 - `src/hgfx.c`: compares the shadow buffer with what is on screen and redraws
   only the rows that changed, in VGA mode 12h. A lead byte (A1-AC or B0-C8)
   followed by a trail byte (A1-FE) is drawn as one 16 pixel wide character.
-- `src/lib`: [codejipsa-tcp](https://github.com/codejipsa/codejipsa-tcp), a small
+- `src/lib`: [JIGU NET](https://github.com/codejipsa/jigu-net), a small
   TCP/IP stack for DOS (packet driver, ARP, IP, UDP, DHCP, DNS, TCP).
 
 ## Building
