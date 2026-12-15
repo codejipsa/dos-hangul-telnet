@@ -1,0 +1,15 @@
+dos-hangul-telnet
+Copyright 2026 코드집사 (codejipsa)
+
+이 제품은 코드집사가 만들었습니다.
+https://github.com/codejipsa/dos-hangul-telnet
+
+src/lib is codejipsa-tcp, Copyright 2026 코드집사 (codejipsa),
+licensed under the Apache License 2.0.
+https://github.com/codejipsa/codejipsa-tcp
+
+dosfont/HANFONT.BIN and bin/HANFONT.BIN are generated from GNU Unifont
+glyphs (https://unifoundry.com/unifont/), Copyright Roman Czyborra,
+Paul Hardy and the Unifont contributors. The font data is used under the
+SIL Open Font License 1.1 (dosfont/OFL-1.1.txt); Unifont is also
+available under the GNU GPL v2 or later with the font embedding exception.
