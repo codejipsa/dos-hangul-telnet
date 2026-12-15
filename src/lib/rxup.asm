@@ -1,4 +1,4 @@
-; Copyright 2026 코드집사 (codejipsa) <codejipsa@gmail.com>
+; Copyright 2026 코드집사 (codejipsa)
 ; https://github.com/codejipsa/codejipsa-tcp
 ; SPDX-License-Identifier: Apache-2.0
 ;

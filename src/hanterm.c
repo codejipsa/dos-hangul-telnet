@@ -1,5 +1,5 @@
 /*
-   Copyright 2026 코드집사 (codejipsa) <codejipsa@gmail.com>
+   Copyright 2026 코드집사 (codejipsa)
    https://github.com/codejipsa/dos-hangul-telnet
    SPDX-License-Identifier: Apache-2.0
 */
@@ -21,6 +21,8 @@
 #include <i86.h>
 #include "app.h"
 #include "hgfx.h"
+
+#define HANTERM_VERSION "0.1.1"
 
 #define COLS 80
 #define MAXROWS 30
@@ -547,7 +549,7 @@ static void send_key(int k)
 
 static int usage(void)
 {
-    printf("HANTERM - telnet client with Korean (EUC-KR) on VGA\n\n"
+    printf("HANTERM " HANTERM_VERSION " - telnet client with Korean (EUC-KR) on VGA\n" APP_CREDIT "\n\n"
            "  HANTERM host [port]     default port 23\n\n"
            "  Alt-X quit   Alt-E local echo on/off\n\n"
            "HANFONT.BIN must be in the same folder as HANTERM.EXE.\n"
@@ -581,6 +583,7 @@ int main(int argc, char **argv)
             strcpy(font, "HANFONT.BIN");
         screen_init(font);
     }
+    status("HANTERM " HANTERM_VERSION "  " APP_CREDIT "\n");
     sprintf(line, "Connecting to %s:%u ...\n", argv[1], port);
     status(line);
     sock = app_connect(argv[1], port, 0);

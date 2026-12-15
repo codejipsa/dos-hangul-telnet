@@ -1,5 +1,5 @@
 /*
-   Copyright 2026 코드집사 (codejipsa) <codejipsa@gmail.com>
+   Copyright 2026 코드집사 (codejipsa)
    https://github.com/codejipsa/codejipsa-tcp
    SPDX-License-Identifier: Apache-2.0
 */
@@ -10,6 +10,9 @@
 #define CODETCP_APP_H
 
 #include "net.h"
+
+#define CODETCP_VERSION "0.1.1"
+#define APP_CREDIT      "(c) 2026 codejipsa  github.com/codejipsa"
 
 extern volatile int app_break;  /* set by Ctrl-C / Ctrl-Break */
 

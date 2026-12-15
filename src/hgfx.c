@@ -1,5 +1,5 @@
 /*
-   Copyright 2026 코드집사 (codejipsa) <codejipsa@gmail.com>
+   Copyright 2026 코드집사 (codejipsa)
    https://github.com/codejipsa/dos-hangul-telnet
    SPDX-License-Identifier: Apache-2.0
 */

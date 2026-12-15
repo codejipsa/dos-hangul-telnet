@@ -1,5 +1,5 @@
 /*
-   Copyright 2026 코드집사 (codejipsa) <codejipsa@gmail.com>
+   Copyright 2026 코드집사 (codejipsa)
    https://github.com/codejipsa/dos-hangul-telnet
    SPDX-License-Identifier: Apache-2.0
 */
@@ -24,7 +24,7 @@ static void mac_print(void)
 
 static int usage(void)
 {
-    printf("CODETCP - small TCP/IP for DOS\n\n"
+    printf("CODETCP " CODETCP_VERSION " - small TCP/IP for DOS\n" APP_CREDIT "\n\n"
            "  CODETCP INFO              packet driver and MAC address\n"
            "  CODETCP DHCP              get an address, save it to CODETCP.CFG\n"
            "  CODETCP DNS name          look up an IPv4 address\n"
